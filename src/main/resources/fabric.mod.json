@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "scriptor_voice",
+	"version": "${version}",
+	"name": "Scriptor Voice Chat Integration",
+	"description": "Lets you cast Scriptor Magicae spells with your voice!",
+	"authors": [
+		"Just_S"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/scriptor_voice/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fun.justs.ScriptorVoiceChatIntegration"
+		],
+		"voicechat": [
+			"fun.justs.ScriptorVoiceChatPlugin"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"voicechat": ">=1.21.1-2.6.24",
+		"scriptor": ">=2.0.14-1.21.1"
+	}
+}

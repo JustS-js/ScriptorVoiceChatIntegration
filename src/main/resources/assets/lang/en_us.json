@@ -1,0 +1,11 @@
+{
+  "message.scriptor_voice.overloaded": "Your voice falters: too many spells at once",
+  "message.scriptor_voice.debug.match": "Heard \"%s\" → %s (error %s)",
+  "message.scriptor_voice.debug.no_match": "Heard \"%s\": not a spell",
+  "message.scriptor_voice.debug.nothing": "Heard nothing",
+  "command.scriptor_voice.status": "Listening: %s, recognizing: %s, queued: %s",
+  "command.scriptor_voice.status.no_model": "Speech model is not loaded (see the server log)",
+  "command.scriptor_voice.known": "Known words (%s): %s",
+  "command.scriptor_voice.match": "%s (error %s)",
+  "command.scriptor_voice.match.none": "This does not sound like a spell"
+}

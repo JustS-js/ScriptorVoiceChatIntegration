@@ -1,0 +1,16 @@
+{
+  "description": "English (Latin script). Spelling is reduced to rough sounds: ph→f, ck/c/q→k, x→ks, y→i, w→u; doubled letters are collapsed. Use with an English model (i.e. vosk-model-small-en-us-0.15) and Latin Scriptor words.",
+  "rules": [
+    ["ph", "f"],
+    ["ck", "k"],
+    ["qu", "kw"],
+    ["x", "ks"],
+    ["c", "k"],
+    ["q", "k"],
+    ["y", "i"],
+    ["w", "u"]
+  ],
+  "letters": "abdefghijklmnoprstuvz",
+  "collapseRepeats": true,
+  "nearGroups": ["ao", "ie", "ou", "ae", "bp", "dt", "gk", "vf", "sz", "mn", "lr"]
+}
