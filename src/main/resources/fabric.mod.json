@@ -3,7 +3,7 @@
 	"id": "scriptor_voice",
 	"version": "${version}",
 	"name": "Scriptor Voice Chat Integration",
-	"description": "Lets you cast Scriptor Magicae spells with your voice!",
+	"description": "Cast Scriptor Magicae spells by saying them out loud in Simple Voice Chat.",
 	"authors": [
 		"Just_S"
 	],
