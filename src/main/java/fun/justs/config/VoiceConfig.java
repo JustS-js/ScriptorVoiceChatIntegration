@@ -91,7 +91,7 @@ public final class VoiceConfig {
         vosk.models.entrySet().removeIf(e -> e.getKey() == null || e.getValue() == null);
 
         workerThreads = Math.clamp(workerThreads, 1, 64);
-        maxQueuedUtterances = Math.clamp(maxQueuedUtterances, 1, 1000);   // столько ячеек очередь выделяет сразу
+        maxQueuedUtterances = Math.clamp(maxQueuedUtterances, 1, 1000);   // the queue allocates this many slots right away
         silenceMs = Math.clamp(silenceMs, 50, 5_000);
         maxUtteranceMs = Math.clamp(maxUtteranceMs, 500, 60_000);
         alternatives = Math.clamp(alternatives, 0, 100);

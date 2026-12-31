@@ -21,7 +21,6 @@ import java.util.List;
 import java.util.Set;
 import java.util.regex.Pattern;
 
-// Russian model
 public class VoskBackend implements SpeechBackend {
     public static final String ID = "vosk";
 
