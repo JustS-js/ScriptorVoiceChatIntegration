@@ -7,7 +7,9 @@
 	"authors": [
 		"Just_S"
 	],
-	"contact": {},
+	"contact": {
+		"sources": "https://github.com/JustS-js/ScriptorVoiceChatIntegration"
+	},
 	"license": "CC0-1.0",
 	"icon": "assets/scriptor_voice/icon.png",
 	"environment": "*",

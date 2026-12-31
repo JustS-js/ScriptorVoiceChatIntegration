@@ -2,6 +2,8 @@
 
 Cast [Scriptor Magicae](https://modrinth.com/mod/scriptor-magicae) spells by saying them out loud in [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat).
 
+![scriptor-voice-casting.gif](scriptor-voice-casting.gif)
+
 The server listens to a player's voice, recognizes speech offline with [Vosk](https://alphacephei.com/vosk/), finds the closest spell in the world's dictionary and casts it the same way as typing it in chat. Costs, cooldowns and everything else work as usual.
 
 Minecraft 1.21.1, Fabric.
