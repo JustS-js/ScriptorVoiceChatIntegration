@@ -1,5 +1,5 @@
 {
-  "message.scriptor_voice.overloaded": "Ваш голос дрожжит: слишком много заклинаний звучит единовременно",
+  "message.scriptor_voice.overloaded": "Ваш голос дрожит: слишком много заклинаний звучит единовременно",
   "message.scriptor_voice.debug.match": "Услышал \"%s\" → %s (ошибка %s)",
   "message.scriptor_voice.debug.no_match": "Услышал \"%s\": не заклинание",
   "message.scriptor_voice.debug.nothing": "Ничего не услышано",
